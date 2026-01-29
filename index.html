@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Squarete</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <img src="assets/logo.jpg" alt="" />
+      <h1>Squarete</h1>
+    </header>
+    <hr />
+    <main>
+      <div class="output">
+        <div class="output-top">
+          <label for="">Tradução</label>
+          <span class="fi fi-us dropdown">
+            <div class="dropdown-content">
+              <span
+                class="fi fi-br"
+                data-lang="pt-BR"
+                data-classlang="fi-br"
+              ></span>
+              <span
+                class="fi fi-es"
+                data-lang="es-ES"
+                data-classlang="fi-es"
+              ></span>
+              <span
+                class="fi fi-us"
+                data-lang="en-US"
+                data-classlang="fi-us"
+              ></span>
+            </div>
+          </span>
+        </div>
+        <textarea id="aiOutput" readonly></textarea>
+      </div>
+      <div class="input">
+        <label for="userInput">Input</label>
+        <textarea id="userInput"></textarea>
+      </div>
+
+      <button id="translateBtn">Traduzir</button>
+    </main>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
